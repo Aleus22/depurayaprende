@@ -1,0 +1,44 @@
+# =====================================================
+# .gitignore — DepuraYAprende
+# =====================================================
+
+# ── ARCHIVOS SENSIBLES (NUNCA subir) ─────────────────
+ADMINISTRADOR/ConfiguracionGeneral/variables_entorno.env
+*.env
+.env.local
+.env.production
+
+# ── BACKUPS DE BASE DE DATOS ─────────────────────────
+BASES_DE_DATOS/Copias_de_Seguridad/
+*.sql.bak
+*.dump
+
+# ── LOGS Y CACHÉ ─────────────────────────────────────
+*.log
+/logs/
+/cache/
+/tmp/
+
+# ── DEPENDENCIAS (si usas Composer) ──────────────────
+/vendor/
+composer.lock
+
+# ── SISTEMA OPERATIVO ────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDEs y Editores ──────────────────────────────────
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+nbproject/
+
+# ── ARCHIVOS TEMPORALES PHP ──────────────────────────
+*.swp
+*.swo
+*~
